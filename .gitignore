@@ -1,0 +1,36 @@
+# ---------------------------------------------------------------------------
+# Large sequence databases -- NOT redistributed in this repo.
+# uniprot_sprot.fasta is ~274 MB, well over GitHub's 100 MB per-file limit.
+# See the "Databases" section of README.md for download instructions.
+# ---------------------------------------------------------------------------
+uniprot_sprot.fasta
+*.fasta.gz
+
+# Large simulation output (30 MB). Regenerate with `python blast101_cli.py stats`.
+logs/randomSW_5M.txt
+
+# Run output -- regenerated on every search
+logs/*.log
+logs/BLsearch.csv
+logs/SWsearch.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / tooling
+.idea/
+.vscode/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local settings overrides (settings.ini itself IS tracked -- it holds the defaults)
+settings.local.ini
+settings.ini.bak

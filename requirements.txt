@@ -1,0 +1,22 @@
+# Blast101 dependencies
+# Install with:  pip install -r requirements.txt
+#
+# Versions below are the ones this code was developed and tested against
+# (Python 3.14 on Windows 11). Loosen the pins if you hit a conflict.
+
+# Substitution matrices (BLOSUM45/50/62/80/90) -- core dependency
+blosum>=2.0.2
+
+# Statistics and plotting, used by calc_bit_and_evalues.py and
+# build_expect_scores.py for the Gumbel fit and E-value calculation
+numpy>=2.0
+scipy>=1.14
+pandas>=2.2
+matplotlib>=3.9
+seaborn>=0.13
+
+# Optional -- only needed for biopython_eg.py, which submits a search to the
+# NCBI BLAST web service. Not required by the CLI, the search modules, or the
+# test suite. Install separately if you want to run that example:
+#   pip install biopython
+# biopython>=1.83
